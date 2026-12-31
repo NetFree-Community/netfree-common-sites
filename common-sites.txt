@@ -498,7 +498,7 @@
 %% תורני
 
 	היברו בוקס
-	http://www.hebrewbooks.org/
+	https://preview.hebrewbooks.org/
 
 	קול הלשון
 	http://www.kolhalashon.com/
